@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 
-import { EXPERIENCE, FAQ, PROJECTS, SKILLS } from "@/lib/portfolio-data";
+import { EXPERIENCE, FAQ, PROJECTS, TARGET_ROLES } from "@/lib/portfolio-data";
 
 /** Public site URL — set `NEXT_PUBLIC_SITE_URL` in production (e.g. https://yourdomain.com). */
 export function getSiteUrl(): string {
@@ -35,10 +35,10 @@ export function getSiteHost(): string {
 export const SITE = {
   name: "Jannatul Jarin",
   title:
-    "Jannatul Jarin | Digital Marketer, SEO & Visual Strategy Portfolio",
-  tagline: "Digital Marketing & Visual Strategist",
+    "Jannatul Jarin | Social Media, Content & Local SEO Portfolio",
+  tagline: "Social Media Manager, Content Writer & Local SEO Specialist",
   description:
-    "Digital marketer and SEO strategist for Bangladesh and remote teams: technical SEO, content, SEM, social growth, analytics, and brand-ready design—with reporting you can act on.",
+    "Portfolio of Jannatul Jarin, targeting Social Media Manager, Social Media Strategist, Content Writer, and Local SEO & Google Business Profile Specialist roles.",
   email: "jannatjarin116@gmail.com",
   linkedIn: "https://www.linkedin.com/in/jannatul-jarin/",
   resume:
@@ -60,7 +60,7 @@ const EXTRA_KEYWORDS = [
 ] as const;
 
 export const KEYWORDS: string[] = [
-  ...SKILLS.map((s) => s),
+  ...TARGET_ROLES,
   ...EXTRA_KEYWORDS,
 ];
 
@@ -159,7 +159,7 @@ export function buildJsonLdGraph() {
   const worksFor = EXPERIENCE.map((exp) => ({
     "@type": "Organization" as const,
     name: exp.company,
-    description: `${exp.type}. ${exp.quote}`,
+    description: `${exp.type}. ${exp.description}`,
   }));
 
   const portfolioItems = PROJECTS.map((project, index) => ({
@@ -239,7 +239,6 @@ export function buildJsonLdGraph() {
         image: absoluteUrl(SITE.ogImagePath),
         email: SITE.email,
         sameAs,
-        knowsAbout: [...SKILLS],
         knowsLanguage: ["English", "Bengali"],
         areaServed: [
           { "@type": "Country", name: "Bangladesh" },

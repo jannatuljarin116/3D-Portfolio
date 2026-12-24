@@ -2,8 +2,7 @@ import { FaqSection } from "@/components/faq-section";
 import { HomeContact } from "@/components/home-contact";
 import { HomeExperience } from "@/components/home-experience";
 import { HomeHero } from "@/components/home-hero";
-import { HomeSkills } from "@/components/home-skills";
-import { HomeTestimonials } from "@/components/home-testimonials";
+import { HomeRoles } from "@/components/home-skills";
 import { HomeWork } from "@/components/home-work";
 
 export default function Home() {
@@ -14,9 +13,8 @@ export default function Home() {
       className="flex flex-1 flex-col outline-none"
     >
       <HomeHero />
-      <HomeSkills />
+      <HomeRoles />
       <HomeExperience />
-      <HomeTestimonials />
       <HomeWork />
       <FaqSection />
       <HomeContact />

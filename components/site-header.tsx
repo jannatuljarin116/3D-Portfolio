@@ -10,8 +10,7 @@ import { cn } from "@/lib/utils";
 
 const NAV = [
   { href: "#experience", label: "Experience" },
-  { href: "#skills", label: "Skills" },
-  { href: "#testimonials", label: "Proof" },
+  { href: "#roles", label: "Roles" },
   { href: "#work", label: "Work" },
   { href: "#faq", label: "FAQ" },
   { href: "#contact", label: "Contact" },

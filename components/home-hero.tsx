@@ -13,18 +13,17 @@ export function HomeHero() {
     >
       <div className="space-y-6">
         <p className="text-accent-brand animate-in fade-in slide-in-from-bottom-2 text-xs font-semibold uppercase tracking-[0.2em] duration-500 motion-reduce:animate-none">
-          Digital marketing · SEO · Social &amp; content
+          Jannatul Jarin · Marketing professional
         </p>
         <h1
           id="hero-heading"
           className="from-foreground via-foreground to-muted-foreground animate-in fade-in slide-in-from-bottom-3 text-4xl font-bold tracking-tight duration-500 fill-mode-both delay-75 motion-reduce:animate-none bg-linear-to-br bg-clip-text text-transparent sm:text-5xl lg:text-6xl"
         >
-          More qualified traffic. Clearer brand story. Measurable growth.
+          Social media, content &amp; local search.
         </h1>
         <p className="text-muted-foreground animate-in fade-in slide-in-from-bottom-3 max-w-lg text-lg leading-relaxed duration-500 fill-mode-both delay-150 motion-reduce:animate-none">
-          I help teams in Bangladesh and abroad turn search, social, and
-          content into pipeline—without gimmicks. Technical SEO, creative, and
-          reporting in one workflow.
+          Social Media Manager · Social Media Strategist · Content Writer ·
+          Local SEO &amp; Google Business Profile Specialist
         </p>
         <div className="animate-in fade-in slide-in-from-bottom-3 flex flex-wrap gap-4 duration-500 fill-mode-both delay-200 motion-reduce:animate-none">
           <Button nativeButton={false} render={<Link href="#work" />}>

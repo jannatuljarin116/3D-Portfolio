@@ -28,11 +28,25 @@ export function SceneBackground() {
     );
     camera.position.z = 6;
 
-    const renderer = new THREE.WebGLRenderer({
+    const canvas = document.createElement("canvas");
+    const context = canvas.getContext("webgl2", {
       antialias: true,
       alpha: true,
       powerPreference: "high-performance",
     });
+    if (!context) {
+      container.style.display = "none";
+      return;
+    }
+
+    let renderer: THREE.WebGLRenderer;
+    try {
+      renderer = new THREE.WebGLRenderer({ canvas, context });
+    } catch {
+      context.getExtension("WEBGL_lose_context")?.loseContext();
+      container.style.display = "none";
+      return;
+    }
     renderer.setSize(window.innerWidth, window.innerHeight);
     renderer.setPixelRatio(Math.min(window.devicePixelRatio, 2));
     renderer.setClearColor(0x000000, 0);

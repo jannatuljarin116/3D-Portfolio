@@ -1,66 +1,41 @@
-export const SKILLS = [
-  "Social Media Strategy & Growth",
-  "Advanced SEO & GEO",
-  "Content Writing & Copy",
-  "Poster & Visual Design",
-  "Search Engine Marketing (SEM)",
-  "Analytics & Reporting",
-  "Brand Psychology",
-  "Market Planning",
-  "Organic Growth Cheat Codes",
-  "Lead Collection",
-  "Marketing Consulting",
-  "Team collaboration",
+export const TARGET_ROLES = [
+  "Social Media Manager",
+  "Social Media Strategist",
+  "Content Writer",
+  "Local SEO & Google Business Profile Specialist",
 ] as const;
 
 export type Experience = {
   company: string;
   type: string;
-  quote: string;
+  period: string;
+  description: string;
 };
 
 export const EXPERIENCE: Experience[] = [
   {
     company: "Rafusoft",
-    type: "Software firm",
-    quote:
-      "Owned social presence end-to-end: reels, statics, and campaign creative—paired with on-page SEO and tight collaboration with design so launches shipped fast.",
+    type: "Professional experience",
+    period: "Jul 2023 – Oct 2025",
+    description: "Digital marketing experience at Rafusoft.",
   },
   {
-    company: "Diptyquest",
-    type: "Recruitment",
-    quote:
-      "Built a consistent employer brand on social, produced high-converting posters, and fed the funnel with SEO-aware content and market research.",
+    company: "All Store BD · Apon Group · TI-Channel · NiramBD",
+    type: "Additional experience",
+    period: "Mar – Aug 2025",
+    description: "Work across four organizations during this period.",
   },
   {
-    company: "Aponn Group",
-    type: "Holding company",
-    quote:
-      "Wrote catalogue and launch copy for rice products, aligned messaging with design, and kept cross-team content workflows on schedule.",
+    company: "Mynt Marketing Agency",
+    type: "Agency experience",
+    period: "From Mar 2026",
+    description: "Marketing experience with Mynt Marketing Agency.",
   },
   {
-    company: "TI-Channel",
-    type: "Islamic OTT",
-    quote:
-      "Named shows, shaped slogans, and sustained daily programming narratives—balancing editorial tone with thumb-stopping posters and short-form edits.",
-  },
-  {
-    company: "AllStoreBD",
-    type: "E‑commerce",
-    quote:
-      "Ran competitor and keyword-informed product copy, daily social cadence, and SEO hygiene so category pages and feeds worked together.",
-  },
-  {
-    company: "NiramBD",
-    type: "Fashion retail",
-    quote:
-      "Campaign posters, motion in Canva, polished product imagery, and search-friendly listings—plus AI-assisted video when speed mattered.",
-  },
-  {
-    company: "Online Food Biz",
-    type: "Food & delivery",
-    quote:
-      "Food-first creatives, order-cycle comms, and growth experiments on social that kept repeat buyers engaged without burning the team.",
+    company: "Australia-based local-service clients",
+    type: "Client experience",
+    period: "From Mar 2026",
+    description: "Local marketing work for Australia-based service businesses.",
   },
 ];
 
