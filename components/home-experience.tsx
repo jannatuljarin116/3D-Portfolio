@@ -39,11 +39,13 @@ export function HomeExperience() {
                     </span>
                   </div>
                 </CardHeader>
-                <CardContent>
-                  <p className="text-muted-foreground text-base leading-relaxed">
-                    {exp.description}
-                  </p>
-                </CardContent>
+                {exp.description ? (
+                  <CardContent>
+                    <p className="text-muted-foreground text-base leading-relaxed">
+                      {exp.description}
+                    </p>
+                  </CardContent>
+                ) : null}
               </Card>
             </article>
           ))}

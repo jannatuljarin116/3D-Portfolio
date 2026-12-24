@@ -9,7 +9,7 @@ export type Experience = {
   company: string;
   type: string;
   period: string;
-  description: string;
+  description?: string;
 };
 
 export const EXPERIENCE: Experience[] = [
@@ -20,10 +20,24 @@ export const EXPERIENCE: Experience[] = [
     description: "Digital marketing experience at Rafusoft.",
   },
   {
-    company: "All Store BD · Apon Group · TI-Channel · NiramBD",
+    company: "All Store BD",
     type: "Additional experience",
     period: "Mar – Aug 2025",
-    description: "Work across four organizations during this period.",
+  },
+  {
+    company: "Apon Group",
+    type: "Additional experience",
+    period: "Mar – Aug 2025",
+  },
+  {
+    company: "TI-Channel",
+    type: "Additional experience",
+    period: "Mar – Aug 2025",
+  },
+  {
+    company: "NiramBD",
+    type: "Additional experience",
+    period: "Mar – Aug 2025",
   },
   {
     company: "Mynt Marketing Agency",

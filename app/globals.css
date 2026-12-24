@@ -106,9 +106,9 @@
   --secondary-foreground: oklch(0.97 0.01 85);
   --muted: oklch(0.26 0.03 265);
   --muted-foreground: oklch(0.72 0.02 265);
-  --accent: oklch(0.28 0.04 265);
+  --accent: #000000;
   --accent-foreground: oklch(0.97 0.01 85);
-  --accent-brand: oklch(0.72 0.14 195);
+  --accent-brand: #00feff;
   /* Readable on --accent-brand-muted in dark UI */
   --accent-brand-foreground: oklch(0.96 0.02 195);
   --accent-brand-muted: oklch(0.28 0.06 195);
